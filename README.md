@@ -10,3 +10,5 @@ An AI-driven Network Intrusion Detection System (NIDS) built using a **Random Fo
 * **Overall Accuracy:** 76.69%
 * **F1-Score:** 74.91%
 
+<img width="731" height="825" alt="Screenshot 2026-06-22 200954" src="https://github.com/user-attachments/assets/3ee3c834-52cd-418e-a5f5-4ce30ebe65b0" />
+ 
